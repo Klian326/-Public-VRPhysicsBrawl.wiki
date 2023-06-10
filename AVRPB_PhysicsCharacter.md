@@ -14,6 +14,8 @@ Important resources:
 
 ## Properties
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/349ac73b-beef-47e6-b769-2c39324b2037)
+
 * ![Icon_Name](https://github.com/Klian326/UnrealDocResources/assets/48155922/c593a170-f382-41f7-a32d-b4d02c08bcb8) **PhysicsRootBoneName** : Root bone for Physical Animation Component, usually "pelvis", it's the bone right after the root. Sometimes it's the root bone like in the case of mixamo's skeleton, which is not compatible right out of the box because it's missing the root bone
 
 * ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) **PhysicalAnimationData** : PhysicalAnimation Data or Profile to use when it's not in ragdoll mode
