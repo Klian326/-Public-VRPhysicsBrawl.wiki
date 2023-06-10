@@ -25,3 +25,11 @@ Component used to handle water logics
 * v͟o͟i͟d͟ **SetTriggerVolume** : Set any ShapeComponent as trigger for this water volume
 
 * ![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) **GetWorldSurfaceHeight** : Returns the Z World Location of this water's surface
+
+## Buoyancy (any component)
+
+Use the tag "Buoyancy [value]", replace [value] with the actual buoyancy value you want to use.
+
+Works on any [UPrimitiveComponent](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/Components/UPrimitiveComponent/) simulating physics.
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/0a1bba68-1b1b-41ce-8ffd-833d7cc0a09e)
