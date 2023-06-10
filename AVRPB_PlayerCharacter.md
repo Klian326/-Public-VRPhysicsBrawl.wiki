@@ -2,6 +2,9 @@ Parent: AVRPB_Character
 
 _Abstract, Blueprintable, BlueprintType_
 ***
+## Structure
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/511a680c-21b1-4868-b340-357d7aa077e6)
 
 ## Properties
 
