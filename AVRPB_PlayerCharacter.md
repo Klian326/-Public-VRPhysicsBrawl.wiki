@@ -1,4 +1,4 @@
-Parent: AVRPB_Character
+Parent: [AVRPB_Character](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/AVRPB_Character)
 
 _Abstract, Blueprintable, BlueprintType_
 ***
