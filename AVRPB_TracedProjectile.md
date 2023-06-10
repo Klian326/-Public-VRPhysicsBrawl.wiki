@@ -7,6 +7,8 @@ Base class for traced projectiles.
 
 ## Properties
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b4081f12-95d2-44d7-9574-094f7c95dd73)
+
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bAutoDestroy** : Auto destroy actor when all the bullet instances are no longer active
 
 * ![Icon_Array_Enum](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/12c6efea-7a87-4a20-8299-ad8b08fe170a) **TraceChannels** : Channels traced by this projectile when travelling
