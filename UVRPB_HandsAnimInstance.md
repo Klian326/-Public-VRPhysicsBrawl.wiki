@@ -18,10 +18,17 @@ Parent class for any AnimBlueprint used to handle animations for AVRPB_PlayerCha
 
 ## Functions
 * v͟o͟i͟d͟ **EditPoseValueByTag** : Edit value using tags as specifying method. New value is float (script using blueprints)
+
 * v͟o͟i͟d͟ **EditPoseValuesByTag** : Edit multiple values using tags as specifying method. New values are float (script using blueprints)
+
 * v͟o͟i͟d͟ **ClearAllPoseValues** : Set all pose values to default (script using blueprints)
 
+***
+
 * v͟o͟i͟d͟ **SetMirrorHandEnabled** : Set mirror hand enabled. This will prevent you from having to create the same animation for both hands
+
 * v͟o͟i͟d͟ **SetFingersProximityTraceEnabled** : Enable or disable finger proximity collision (ControlRig)
+
 * v͟o͟i͟d͟ **SetIndexIKEnabled** : Enable or disable IndexIK for this hand (ControlRig)
+
 * v͟o͟i͟d͟ **UpdateIndexIKTarget** : Update IndexIK target, must specify which hand (ControlRig)
