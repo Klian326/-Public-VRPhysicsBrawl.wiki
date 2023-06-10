@@ -59,3 +59,27 @@ Actor Component used to handle Physics Damage using Hit data
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bDamageDebugTextEnabled** : Show text debug on screen containing physics damage infos
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bFieldDebugEnabled** : Trace a cyano sphere to show the extent of the Chaos destruction force field applied to the scene
+
+## Functions
+
+### Damage
+
+* ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **TimerBetweenTwoHitsIsValid** : Returns true if timer between two hits is still running, preventing another damage to happen
+
+* **StartTimerBetweenTwoHits** : Start a timer between two hits, preventing another damage to happen
+
+* **ResetTimerBetweenTwoHits** : Reset (re-trigger) a timer between two hits, preventing another damage to happen
+
+* ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **CalculateDamage** : Calculates the damage, based on the class properties (DamageRange, ImpactForceRange, EffectsDataTable)
+
+* ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **CalculateDamageAndSpawnEffects** : Calculates the damage, based on the class properties (DamageRange, ImpactForceRange, EffectsDataTable), and spawn impact visual/sound effects
+
+* **ApplyPhysicsPointDamage** : Calculates the damage, based on the class properties (DamageRange, ImpactForceRange, EffectsDataTable), and spawn impact visual/sound effects. Also apply the damage as "PointDamage"
+
+### Filters
+
+* ![Icon_Array_Pointer](https://github.com/Klian326/UnrealDocResources/assets/48155922/f5ae5f56-8a01-4a77-bd6a-bb6bfbf0ca5d) **GetDamageAreas** : Returns an Array of DamageAreas. These Box Components are used to determine which volume of the weapon can be used to apply damage on impact
+* **SetDamageAreas** : Set a list of BoxComponents used to determine which volume of the weapon can be used to apply damage on impact
+* **ClearDamageAreas** : Clear all the BoxComponents previously used to determine which volume of the weapon can be used to apply damage on impact
+* **AddDamageArea** : Add a BoxComponents, it will be used to determine which volume of the weapon can be used to apply damage on impact
+* **RemoveDamageArea** : Removes one specific BoxComponent previously used to determine which volume of the weapon can be used to apply damage on impact
