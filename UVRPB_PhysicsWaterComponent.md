@@ -18,3 +18,8 @@ Component used to handle water logics
 
 ## Functions
 
+* ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) **GetTriggerVolume** : Returns the ShapeComponent used as trigger for this water volume
+
+* v͟o͟i͟d͟ **SetTriggerVolume** : Set any ShapeComponent as trigger for this water volume
+
+* ![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) **GetWorldSurfaceHeight** : Returns the Z World Location of this water's surface
