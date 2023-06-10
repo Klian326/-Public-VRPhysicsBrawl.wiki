@@ -25,6 +25,8 @@ Actor Component used for interaction communications with the player.
 
 ## BlueprintAssignable
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/1d28e280-99e7-400f-9087-49636e1d4923)
+
 * **OnGrabInteract** : Default interaction delegate, called when GrabInteraction happen (FOnGrabInteract, ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) PlayerCharacter, ![Icon_Enum](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/718719d9-51d5-4fec-a96a-13fb5876ab6b) Hand, ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) Component, ![Icon_Name](https://github.com/Klian326/UnrealDocResources/assets/48155922/c593a170-f382-41f7-a32d-b4d02c08bcb8) BoneName)
 
 * **OnReleasedFromPlayer** : Default interaction delegate, called when this actor is baing released (FOnGrabInteract, ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) PlayerCharacter, ![Icon_Enum](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/718719d9-51d5-4fec-a96a-13fb5876ab6b) Hand, ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) Component, ![Icon_Name](https://github.com/Klian326/UnrealDocResources/assets/48155922/c593a170-f382-41f7-a32d-b4d02c08bcb8) BoneName)
