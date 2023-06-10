@@ -47,3 +47,11 @@ Parent class for any AnimBlueprint used to handle animations for AVRPB_PlayerCha
 * **OnEditPoseValueByTag** : Called when editing value using tags as specifying method. New value is float (FOnEditPoseValueByTag, ![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) NewValue, ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) Tag)
 * **OnEditPoseValuesByTag** : Called when edit multiple values using tags as specifying method. New values are float (FOnEditPoseValuesByTag, ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) NewValues)
 * **OnClearAllPoseValues** : Called when set all pose values to default (FOnClearAllPoseValues)
+
+### Examples
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/57d4bd11-5926-4a08-be5b-03380d91ce51)
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/dfc1a74a-b2ad-40ec-9b78-b288013a1833)
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/60b05efe-bb4a-400e-a1bd-b1b92d8e4840)
