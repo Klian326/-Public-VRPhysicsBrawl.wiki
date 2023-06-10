@@ -66,27 +66,27 @@ Actor Component used to handle Physics Damage using Hit data
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **TimerBetweenTwoHitsIsValid** : Returns true if timer between two hits is still running, preventing another damage to happen
 
-* **StartTimerBetweenTwoHits** : Start a timer between two hits, preventing another damage to happen
+* v͟o͟i͟d͟ **StartTimerBetweenTwoHits** : Start a timer between two hits, preventing another damage to happen
 
-* **ResetTimerBetweenTwoHits** : Reset (re-trigger) a timer between two hits, preventing another damage to happen
+* v͟o͟i͟d͟ **ResetTimerBetweenTwoHits** : Reset (re-trigger) a timer between two hits, preventing another damage to happen
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **CalculateDamage** : Calculates the damage, based on the class properties (DamageRange, ImpactForceRange, EffectsDataTable)
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **CalculateDamageAndSpawnEffects** : Calculates the damage, based on the class properties (DamageRange, ImpactForceRange, EffectsDataTable), and spawn impact visual/sound effects
 
-* **ApplyPhysicsPointDamage** : Calculates the damage, based on the class properties (DamageRange, ImpactForceRange, EffectsDataTable), and spawn impact visual/sound effects. Also apply the damage as "PointDamage"
+* v͟o͟i͟d͟ **ApplyPhysicsPointDamage** : Calculates the damage, based on the class properties (DamageRange, ImpactForceRange, EffectsDataTable), and spawn impact visual/sound effects. Also apply the damage as "PointDamage"
 
 ### Filters
 
 * ![Icon_Array_Pointer](https://github.com/Klian326/UnrealDocResources/assets/48155922/f5ae5f56-8a01-4a77-bd6a-bb6bfbf0ca5d) **GetDamageAreas** : Returns an Array of DamageAreas. These Box Components are used to determine which volume of the weapon can be used to apply damage on impact
 
-* **SetDamageAreas** : Set a list of BoxComponents used to determine which volume of the weapon can be used to apply damage on impact
+* v͟o͟i͟d͟ **SetDamageAreas** : Set a list of BoxComponents used to determine which volume of the weapon can be used to apply damage on impact
 
-* **ClearDamageAreas** : Clear all the BoxComponents previously used to determine which volume of the weapon can be used to apply damage on impact
+* v͟o͟i͟d͟ **ClearDamageAreas** : Clear all the BoxComponents previously used to determine which volume of the weapon can be used to apply damage on impact
 
-* **AddDamageArea** : Add a BoxComponents, it will be used to determine which volume of the weapon can be used to apply damage on impact
+* v͟o͟i͟d͟ **AddDamageArea** : Add a BoxComponents, it will be used to determine which volume of the weapon can be used to apply damage on impact
 
-* **RemoveDamageArea** : Removes one specific BoxComponent previously used to determine which volume of the weapon can be used to apply damage on impact
+* v͟o͟i͟d͟ **RemoveDamageArea** : Removes one specific BoxComponent previously used to determine which volume of the weapon can be used to apply damage on impact
 
 * ![Icon_Array_Pointer](https://github.com/Klian326/UnrealDocResources/assets/48155922/f5ae5f56-8a01-4a77-bd6a-bb6bfbf0ca5d) **OverlappingAnyDamageArea** : Returns true if the provided location is contained in any of the listed "DamageAreas". When debug is enabled, Orange crosses rappresent impacts outside any damage area. Green crosses rappresent impacts inside any damage area
 
@@ -94,9 +94,9 @@ Actor Component used to handle Physics Damage using Hit data
 
 * ![Icon_Map_Pointer-float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/5afc7458-f000-48f4-bdd1-eee72353d0d7) GetStickDirections : Get the list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality. The float parameter is used to specify a tollerance about that direction. If the impact normal is within any of those thresholds, the weapon can stick
 
-* **SetStickDirections** : Set a list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality. The float parameter is used to specify a tollerance about that direction. If the impact normal is within any of those thresholds, the weapon can stick
+* v͟o͟i͟d͟ **SetStickDirections** : Set a list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality. The float parameter is used to specify a tollerance about that direction. If the impact normal is within any of those thresholds, the weapon can stick
 
-* **ClearStickDirections** : Clear the list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality
+* v͟o͟i͟d͟ **ClearStickDirections** : Clear the list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **AddStickDirection** : Add an entry to the list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality. The float parameter is used to specify a tollerance about that direction. If the impact normal is within any of those thresholds, the weapon can stick
 
@@ -108,6 +108,6 @@ Actor Component used to handle Physics Damage using Hit data
 
 * ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) **GetRadialPhysicsFieldComponentsReferences** : Returns all the components needed to calculate and apply a PhysicsField
 
-* **SetRadialPhysicsFieldComponentsReferences** : Set all the components needed to calculate and apply a PhysicsField
+* v͟o͟i͟d͟ **SetRadialPhysicsFieldComponentsReferences** : Set all the components needed to calculate and apply a PhysicsField
 
-* **StickWithComponent** : This fuction will create a dynamic constraint to stick the two interacting components together
+* v͟o͟i͟d͟ **StickWithComponent** : This fuction will create a dynamic constraint to stick the two interacting components together
