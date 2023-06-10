@@ -1,4 +1,4 @@
-Parent: [ACharacter](https://docs.unrealengine.com/5.2/en-US/API/Runtime/Engine/Components/UActorComponent/)
+Parent: [AVRPB_Character](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/AVRPB_Character)
 
 _Abstract, Blueprintable_
 
