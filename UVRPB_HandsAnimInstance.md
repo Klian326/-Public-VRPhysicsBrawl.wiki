@@ -6,6 +6,8 @@ Parent class for any AnimBlueprint used to handle animations for AVRPB_PlayerCha
 
 ## Properties
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b4e5ef16-38de-42f0-a2a6-3ee1c82ec7de)
+
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bMirror** : Mirror left hand so you don't need multiple animations
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bFingersProximityTrace** : Should trace proximity collision for fingers (ControlRig)
