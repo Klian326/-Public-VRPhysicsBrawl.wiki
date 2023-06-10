@@ -16,8 +16,15 @@ Actor Component used to handle firearms logics
 * ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) RecoilAngularForce : Angular force range to apply when fire a bullet
 * ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) DefaultEffects : Visual effects assigned to this firearm
 
-
-
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/a1cf6a29-0330-4a9d-96d3-f298111b1bf5)
 
 ## FUNCTIONS
+
+* ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) **GetMagazineCapacity** : Returns magazine maximum capacity ("MagazineCapacity" property)
+* ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) **GetMagazineCount** : Returns how many bullets the mag is currently filled with
+* ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) **GetMagazineInverseCount** : Returns how many bullets have been shoot already and missing from the mag
+* **AddMagazineCount** : Add a precise amount of bullets to the mag, will return any amount exceeding the "MagazineCapacity"
+* **ReloadMagazine** : Fully reload the magazine, will return the total amount reloaded
+* **EmptyMagazine** : Completely empty the magazine, will return the total amount removed
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/4280ae39-ee0b-4dfe-85ca-f5653757636f)
