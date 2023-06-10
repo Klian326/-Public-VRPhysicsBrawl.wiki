@@ -20,3 +20,6 @@ Parent class for any AnimBlueprint used to handle animations for AVRPB_PhysicsCh
 
 * ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) **CharacterPointer** : Pointer to owning character
 
+### AnimGraph
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/1d3d8765-0d4e-468d-a51e-531c2a381e8a)
