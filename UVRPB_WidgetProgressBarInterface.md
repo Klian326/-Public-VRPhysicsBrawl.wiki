@@ -3,6 +3,8 @@ Parent: [UInterface](https://docs.unrealengine.com/5.2/en-US/API/Runtime/CoreUOb
 _MinimalAPI_
 ***
 
+This interface allows communication between any blueprint widget class and [UVRPB_ProgressBarComponent](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/UVRPB_ProgressBarComponent)
+
 ## BlueprintNativeEvent
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/cfe8874c-6294-4073-9659-b2c6b85c2d76)
