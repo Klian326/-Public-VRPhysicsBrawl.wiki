@@ -86,6 +86,8 @@ Actor Component used to handle Physics Damage using Hit data
 
 ### Filters
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/79caad89-1e44-4c46-89a3-8ed32e74b175)
+
 * ![Icon_Array_Pointer](https://github.com/Klian326/UnrealDocResources/assets/48155922/f5ae5f56-8a01-4a77-bd6a-bb6bfbf0ca5d) **GetDamageAreas** : Returns an Array of DamageAreas. These Box Components are used to determine which volume of the weapon can be used to apply damage on impact
 
 * v͟o͟i͟d͟ **SetDamageAreas** : Set a list of BoxComponents used to determine which volume of the weapon can be used to apply damage on impact
