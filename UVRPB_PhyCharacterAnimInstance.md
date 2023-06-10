@@ -6,6 +6,8 @@ Parent class for any AnimBlueprint used to handle animations for AVRPB_PhysicsCh
 
 ## Properties
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/c4545632-27f1-4f3f-8e8e-1298d51afff9)
+
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bGettingUpFromRagdoll** : The owning character is currently getting up from ragdoll
 
 * ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) **MontagesBlendSettings** : MontageBlendSettings to use when getting up from ragdoll
