@@ -21,6 +21,8 @@ Parent class for any AnimBlueprint used to handle animations for AVRPB_PlayerCha
 ## Functions
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/f706644f-9c94-4d1c-a109-0de9414ba373)
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bd85e028-0d90-48e6-af45-222d8f2ab63a)
+
 
 * v͟o͟i͟d͟ **EditPoseValueByTag** : Edit value using tags as specifying method. New value is float (script using blueprints)
 
