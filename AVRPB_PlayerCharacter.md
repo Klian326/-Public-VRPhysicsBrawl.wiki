@@ -95,6 +95,8 @@ _Abstract, Blueprintable, BlueprintType_
 
 ### HandAnimations
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/172c1a4a-a84e-42d0-9d0f-b160a3d65a9d)
+
 * ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) **GetHandAnimInstance** : Returns the AnimInstance of the specified hand. AnimInstance class must derive from "UVRPB_HandsAnimInstance"
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **IsValidHandAnimInstance** : Returns if AnimInstance is a valid UVRPB_HandsAnimInstance
