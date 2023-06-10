@@ -44,11 +44,12 @@
 
 * **FPhysicsFieldComponentsHitData**
 
-![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/45d6c921-66b2-4e25-a2d2-111f151404fb)
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/94541b55-311a-4d00-8726-73cb3e2e60df)
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/d02fb43f-2d92-4495-bd96-6171f3125b05)
 
 * **FPhysicsFieldRadialHitData**
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/45d6c921-66b2-4e25-a2d2-111f151404fb)
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fd615e-20b1-4a7d-88b4-c7fc24ffd463)
