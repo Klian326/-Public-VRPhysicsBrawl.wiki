@@ -58,6 +58,8 @@ Actor Component used to handle Physics Damage using Hit data
 
 ### Debug
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/52067cd0-372f-4c67-90ba-dd45f3801ed7)
+
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bDebugEnabled** : Show debug
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bContactDebugEnabled** : Show small debug crosses on collisions. Orange = not in damage volume / Green = in damage volume
