@@ -117,5 +117,7 @@ _Abstract, Blueprintable, BlueprintType_
 
 ## BlueprintAssignable
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/f16c0d36-5026-4025-96da-99e9972f41b6)
+
 * **OnHandGrab** : Called when grabbing something (FOnHandGrab, ![Icon_Enum](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/718719d9-51d5-4fec-a96a-13fb5876ab6b) Hand, ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) InteractionData)
 * **OnHandGrabEnd** : Called when releasing something (FOnHandGrabEnd, ![Icon_Enum](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/718719d9-51d5-4fec-a96a-13fb5876ab6b) Hand, ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) InteractionData)
