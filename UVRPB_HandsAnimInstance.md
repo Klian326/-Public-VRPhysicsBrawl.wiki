@@ -39,3 +39,9 @@ Parent class for any AnimBlueprint used to handle animations for AVRPB_PlayerCha
 * v͟o͟i͟d͟ **SetIndexIKEnabled** : Enable or disable IndexIK for this hand (ControlRig)
 
 * v͟o͟i͟d͟ **UpdateIndexIKTarget** : Update IndexIK target, must specify which hand (ControlRig)
+
+## BlueprintAssignable
+
+* **OnEditPoseValueByTag** : Called when editing value using tags as specifying method. New value is float (script using blueprints)
+* **OnEditPoseValuesByTag** : Called when edit multiple values using tags as specifying method. New values are float (script using blueprints)
+* **OnClearAllPoseValues** : Called when set all pose values to default (script using blueprints)
