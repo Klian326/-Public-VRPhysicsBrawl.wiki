@@ -43,4 +43,6 @@ Base class for traced projectiles.
 
 ## BlueprintAssignable
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/398fc54a-6af1-4e3d-991b-4a79a49b6ffc)
+
 * **OnProjectileHit** : Called when any projectile instance hit something (FOnProjectileHit, ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) ProjectileHit)
