@@ -18,6 +18,8 @@ Component used to handle water logics
 
 ## Functions
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/910915e9-dec0-4e50-99ee-f48b8149fb98)
+
 * ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) **GetTriggerVolume** : Returns the ShapeComponent used as trigger for this water volume
 
 * v͟o͟i͟d͟ **SetTriggerVolume** : Set any ShapeComponent as trigger for this water volume
