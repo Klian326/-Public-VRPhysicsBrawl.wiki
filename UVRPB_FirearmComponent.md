@@ -23,13 +23,13 @@ Actor Component used to handle firearms logics
 * ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) **GetMagazineCapacity** : Returns magazine maximum capacity ("MagazineCapacity" property)
 * ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) **GetMagazineCount** : Returns how many bullets the mag is currently filled with
 * ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) **GetMagazineInverseCount** : Returns how many bullets have been shoot already and missing from the mag
-* **AddMagazineCount** : Add a precise amount of bullets to the mag, will return any amount exceeding the "MagazineCapacity"
-* **ReloadMagazine** : Fully reload the magazine, will return the total amount reloaded
-* **EmptyMagazine** : Completely empty the magazine, will return the total amount removed
+* v͟o͟i͟d͟ **AddMagazineCount** : Add a precise amount of bullets to the mag, will return any amount exceeding the "MagazineCapacity"
+* v͟o͟i͟d͟ **ReloadMagazine** : Fully reload the magazine, will return the total amount reloaded
+* v͟o͟i͟d͟ **EmptyMagazine** : Completely empty the magazine, will return the total amount removed
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **PullTrigger** : Main action when pulling the trigger, will call the FireAction function, which will then call the OnFire delegate etc..
-* **ReleaseTrigger** : Main action when releasing the trigger
-* **SpawnMuzzleVisualEffect** : Spawn the muzzle visual effects, gathered from property "DefaultEffects"
-* **PlayFirearmSoundEffect** : Spawn the selected sound effect, gathered from property "DefaultEffects"
+* v͟o͟i͟d͟ **ReleaseTrigger** : Main action when releasing the trigger
+* v͟o͟i͟d͟ **SpawnMuzzleVisualEffect** : Spawn the muzzle visual effects, gathered from property "DefaultEffects"
+* v͟o͟i͟d͟ **PlayFirearmSoundEffect** : Spawn the selected sound effect, gathered from property "DefaultEffects"
 
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/4280ae39-ee0b-4dfe-85ca-f5653757636f)
