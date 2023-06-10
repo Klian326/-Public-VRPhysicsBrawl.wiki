@@ -26,6 +26,8 @@ Important resources:
 
 ## Functions
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/00bb3540-a6eb-48cf-8a61-1f8cdd367d90)
+
 * ![Icon_Transform](https://github.com/Klian326/UnrealDocResources/assets/48155922/913d43cb-a500-4f31-8ff2-e166930b038b) **GetInitialSkeletalRelativeTransform** : Returns initial relative trasform of the skeletal mesh component. Used when getting up to reset correct relative transform of the skeletal mesh when ending ragdoll mode
 
 * ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) **GetPhysicalAnimationComponent** : Returns PhysicalAnimationComponent
