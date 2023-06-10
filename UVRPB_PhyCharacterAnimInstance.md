@@ -26,4 +26,6 @@ This AnimGraph structure will sync Snapshot Pose (default slot name: "_RagdollGe
 
 Make sure to override the current PhysAnimRootBone location to 0.0f ("pelvis" by default)
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/8bc47ff5-4e98-458c-b1fd-25afd3244d8e)
+
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/1d3d8765-0d4e-468d-a51e-531c2a381e8a)
