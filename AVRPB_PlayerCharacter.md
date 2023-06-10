@@ -96,3 +96,9 @@ _Abstract, Blueprintable, BlueprintType_
 * v͟o͟i͟d͟ **SetMirrorHandEnabled** : Set mirror hand enabled. This will prevent you from having to create the same animation for both hands ([UVRPB_HandsAnimInstance](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/UVRPB_HandsAnimInstance))
 
 * v͟o͟i͟d͟ **ClearAllPoseValues** : Set all pose values to default ([UVRPB_HandsAnimInstance](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/UVRPB_HandsAnimInstance))
+
+* v͟o͟i͟d͟ **SetFingersProximityTraceEnabled** : Enable or disable finger proximity collision (ControlRig)
+
+* v͟o͟i͟d͟ **SetIndexIKEnabled** : Enable or disable IndexIK for this hand (ControlRig)
+
+* v͟o͟i͟d͟ **UpdateIndexIKTarget** : Update IndexIK target, must specify which hand (ControlRig)
