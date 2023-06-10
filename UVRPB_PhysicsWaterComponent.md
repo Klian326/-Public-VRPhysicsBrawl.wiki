@@ -1,0 +1,17 @@
+Parent: [UActorComponent](https://docs.unrealengine.com/5.2/en-US/API/Runtime/Engine/Components/UActorComponent/)
+
+_meta=(BlueprintSpawnableComponent)_
+
+***
+
+Component used to handle water logics
+
+## Properties
+* ![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) **WaterLinearDamping** : Physics Linear Damping to add to any physics component entering this water volume (additive!)
+
+* ![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) **WaterAngularDamping** : Physics Angular Damping to add to any physics component entering this water volume (additive!)
+
+* ![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) **BuoyancyFadeHeight** : Fade area used to stabilize bodies. It's from the surface so the greater this value is, the more your component will be immerged inside the water volume and not on the surface. If this value is too small, the bouyancyness will be unstable and pretty chaotic
+
+## Functions
+
