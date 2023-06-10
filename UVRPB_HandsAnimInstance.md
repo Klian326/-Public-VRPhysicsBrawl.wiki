@@ -6,22 +6,22 @@ Parent class for any AnimBlueprint used to handle animations for AVRPB_PlayerCha
 
 ## Properties
 
-![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bMirror** : Mirror left hand so you don't need multiple animations
+* ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bMirror** : Mirror left hand so you don't need multiple animations
 
-![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bFingersProximityTrace** : Should trace proximity collision for fingers (ControlRig)
+* ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bFingersProximityTrace** : Should trace proximity collision for fingers (ControlRig)
 
-![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bIndexIK** : Should use IndexIK for this hand (ControlRig)
+* ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bIndexIK** : Should use IndexIK for this hand (ControlRig)
 
-![Icon_Vector](https://github.com/Klian326/UnrealDocResources/assets/48155922/33654158-b193-46c8-bccb-c6c97b127bbc) **L_IndexIKTarget** : Left IndexIK target (ControlRig)
+* ![Icon_Vector](https://github.com/Klian326/UnrealDocResources/assets/48155922/33654158-b193-46c8-bccb-c6c97b127bbc) **L_IndexIKTarget** : Left IndexIK target (ControlRig)
 
-![Icon_Vector](https://github.com/Klian326/UnrealDocResources/assets/48155922/33654158-b193-46c8-bccb-c6c97b127bbc) **R_IndexIKTarget** : Right IndexIK target (ControlRig)
+* ![Icon_Vector](https://github.com/Klian326/UnrealDocResources/assets/48155922/33654158-b193-46c8-bccb-c6c97b127bbc) **R_IndexIKTarget** : Right IndexIK target (ControlRig)
 
 ## Functions
-v͟o͟i͟d͟ **EditPoseValueByTag** : Edit value using tags as specifying method. New value is float (script using blueprints)
-v͟o͟i͟d͟ **EditPoseValuesByTag** : Edit multiple values using tags as specifying method. New values are float (script using blueprints)
-v͟o͟i͟d͟ **ClearAllPoseValues** : Set all pose values to default (script using blueprints)
+* v͟o͟i͟d͟ **EditPoseValueByTag** : Edit value using tags as specifying method. New value is float (script using blueprints)
+* v͟o͟i͟d͟ **EditPoseValuesByTag** : Edit multiple values using tags as specifying method. New values are float (script using blueprints)
+* v͟o͟i͟d͟ **ClearAllPoseValues** : Set all pose values to default (script using blueprints)
 
-v͟o͟i͟d͟ **SetMirrorHandEnabled** : Set mirror hand enabled. This will prevent you from having to create the same animation for both hands
-v͟o͟i͟d͟ **SetFingersProximityTraceEnabled** : Enable or disable finger proximity collision (ControlRig)
-v͟o͟i͟d͟ **SetIndexIKEnabled** : Enable or disable IndexIK for this hand (ControlRig)
-v͟o͟i͟d͟ **UpdateIndexIKTarget** : Update IndexIK target, must specify which hand (ControlRig)
+* v͟o͟i͟d͟ **SetMirrorHandEnabled** : Set mirror hand enabled. This will prevent you from having to create the same animation for both hands
+* v͟o͟i͟d͟ **SetFingersProximityTraceEnabled** : Enable or disable finger proximity collision (ControlRig)
+* v͟o͟i͟d͟ **SetIndexIKEnabled** : Enable or disable IndexIK for this hand (ControlRig)
+* v͟o͟i͟d͟ **UpdateIndexIKTarget** : Update IndexIK target, must specify which hand (ControlRig)
