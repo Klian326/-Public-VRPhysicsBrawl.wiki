@@ -89,10 +89,10 @@ _Abstract, Blueprintable, BlueprintType_
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **IsValidHandAnimInstance** : Returns if AnimInstance is a valid UVRPB_HandsAnimInstance
 
-* v͟o͟i͟d͟ **EditPoseValueByTag** : Edit pose value using tags as specifying method
+* v͟o͟i͟d͟ **EditPoseValueByTag** : Edit pose value using tags as specifying method ([UVRPB_HandsAnimInstance](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/UVRPB_HandsAnimInstance))
 
-* v͟o͟i͟d͟ **EditPoseValuesByTag** : Edit multiple pose values using tags as specifying method
+* v͟o͟i͟d͟ **EditPoseValuesByTag** : Edit multiple pose values using tags as specifying method ([UVRPB_HandsAnimInstance](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/UVRPB_HandsAnimInstance))
 
-* v͟o͟i͟d͟ **SetMirrorHandEnabled** : Set mirror hand enabled. This will prevent you from having to create the same animation for both hands
+* v͟o͟i͟d͟ **SetMirrorHandEnabled** : Set mirror hand enabled. This will prevent you from having to create the same animation for both hands ([UVRPB_HandsAnimInstance](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/UVRPB_HandsAnimInstance))
 
-* v͟o͟i͟d͟ **ClearAllPoseValues** : Set all pose values to default (script using blueprints)
+* v͟o͟i͟d͟ **ClearAllPoseValues** : Set all pose values to default ([UVRPB_HandsAnimInstance](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/UVRPB_HandsAnimInstance))
