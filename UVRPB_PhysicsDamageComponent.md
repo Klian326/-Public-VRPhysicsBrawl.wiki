@@ -28,6 +28,10 @@ Actor Component used to handle Physics Damage using Hit data
 * ![Icon_Set_Name](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/aa504237-6062-4c8e-94e2-6325d46d62cb) **PhysicalMaterialStickBlacklist** : The system will prevent this weapon from sticking to the Physical Materials specified in this list. Has no effect when using the Whitelist
 * ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) **StickConstraintProfileInstance** : ConstraintProfile when sticking to something. Setting the linear limit to something greater than 0 will enable the ability to penetrate by the specified limit
 
+* ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bApplyField** : Should apply a PhysicsField when damage event happen?
+* ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) **PhysicsFieldData** : Specify the HitField data
+
+
 ### Debug
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bDebugEnabled** : Show debug
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bContactDebugEnabled** : Show small debug crosses on collisions. Orange = not in damage volume / Green = in damage volume
