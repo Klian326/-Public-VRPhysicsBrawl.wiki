@@ -6,10 +6,10 @@ Custom movement component used for VR syncing between capsule and HMD.
 
 ## PROPERTIES
 
-* **HeadTraceChannels**: Set of channels to trace when changing the character's height, if any collision is detected, it will prevent the head to clip into any obstacle placed upon it
-* **bCanClimb**: This is a general switch to enable or disable the climbing mechaninc
-* **ClimbingInterpSpeed**: Speed which the system will interpolate the character's current location to the target location provided by any climbing hand
-* **InWaterHeightPercentage**: How much of the capsule (in height) should stay inside water when swimming on the surface
+* ![Icon_Array_Enum](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/12c6efea-7a87-4a20-8299-ad8b08fe170a) HeadTraceChannels: Set of channels to trace when changing the character's height, if any collision is detected, it will prevent the head to clip into any obstacle placed upon it
+* ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bCanClimb: This is a general switch to enable or disable the climbing mechaninc
+* ![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) ClimbingInterpSpeed: Speed which the system will interpolate the character's current location to the target location provided by any climbing hand
+* ![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) InWaterHeightPercentage: How much of the capsule (in height) should stay inside water when swimming on the surface
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/fbafbd35-fb7e-4f07-9eca-052b07a789d7)
 
