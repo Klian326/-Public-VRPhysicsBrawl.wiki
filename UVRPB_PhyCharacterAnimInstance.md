@@ -1,0 +1,18 @@
+Parent: [UAnimInstance](https://docs.unrealengine.com/5.2/en-US/API/Runtime/Engine/Animation/UAnimInstance/)
+
+***
+
+Parent class for any AnimBlueprint used to handle animations for AVRPB_PhysicsCharacter.
+
+## Properties
+
+* ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bGettingUpFromRagdoll** : The owning character is currently getting up from ragdoll
+
+* ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) **MontagesBlendSettings** : MontageBlendSettings to use when getting up from ragdoll
+
+* ![Icon_Array_Pointer](https://github.com/Klian326/UnrealDocResources/assets/48155922/f5ae5f56-8a01-4a77-bd6a-bb6bfbf0ca5d) **GetUpMontagesUp** : Getup Montages (will pick one randomly) when root animation bone is facing up
+
+* ![Icon_Array_Pointer](https://github.com/Klian326/UnrealDocResources/assets/48155922/f5ae5f56-8a01-4a77-bd6a-bb6bfbf0ca5d) **GetUpMontagesDown** : Getup Montages (will pick one randomly) when root animation bone is facing down
+
+* ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) **CharacterPointer** : Pointer to owning character
+
