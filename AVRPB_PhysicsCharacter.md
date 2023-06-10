@@ -38,4 +38,6 @@ Important resources:
 
 ## BlueprintAssignable
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/67510c31-b5c6-4d1f-a69f-5f3893a21b3b)
+
 * **OnGetUpMontageFinish** : Delegate called when the "GetUp" AnimMontage is over (will specify if it's been interrupted or not) (FOnGetUpMontageFinish, ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bInterrupted)
