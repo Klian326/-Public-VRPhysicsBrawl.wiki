@@ -19,6 +19,9 @@ Parent class for any AnimBlueprint used to handle animations for AVRPB_PlayerCha
 * ![Icon_Vector](https://github.com/Klian326/UnrealDocResources/assets/48155922/33654158-b193-46c8-bccb-c6c97b127bbc) **R_IndexIKTarget** : Right IndexIK target (ControlRig)
 
 ## Functions
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/f706644f-9c94-4d1c-a109-0de9414ba373)
+
 * v͟o͟i͟d͟ **EditPoseValueByTag** : Edit value using tags as specifying method. New value is float (script using blueprints)
 
 * v͟o͟i͟d͟ **EditPoseValuesByTag** : Edit multiple values using tags as specifying method. New values are float (script using blueprints)
