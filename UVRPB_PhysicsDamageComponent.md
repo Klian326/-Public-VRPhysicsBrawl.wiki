@@ -79,7 +79,27 @@ Actor Component used to handle Physics Damage using Hit data
 ### Filters
 
 * ![Icon_Array_Pointer](https://github.com/Klian326/UnrealDocResources/assets/48155922/f5ae5f56-8a01-4a77-bd6a-bb6bfbf0ca5d) **GetDamageAreas** : Returns an Array of DamageAreas. These Box Components are used to determine which volume of the weapon can be used to apply damage on impact
+
 * **SetDamageAreas** : Set a list of BoxComponents used to determine which volume of the weapon can be used to apply damage on impact
+
 * **ClearDamageAreas** : Clear all the BoxComponents previously used to determine which volume of the weapon can be used to apply damage on impact
+
 * **AddDamageArea** : Add a BoxComponents, it will be used to determine which volume of the weapon can be used to apply damage on impact
+
 * **RemoveDamageArea** : Removes one specific BoxComponent previously used to determine which volume of the weapon can be used to apply damage on impact
+
+* ![Icon_Array_Pointer](https://github.com/Klian326/UnrealDocResources/assets/48155922/f5ae5f56-8a01-4a77-bd6a-bb6bfbf0ca5d) **OverlappingAnyDamageArea** : Returns true if the provided location is contained in any of the listed "DamageAreas". When debug is enabled, Orange crosses rappresent impacts outside any damage area. Green crosses rappresent impacts inside any damage area
+
+### Stick
+
+* ![Icon_Map_Pointer-float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/5afc7458-f000-48f4-bdd1-eee72353d0d7) GetStickDirections : Get the list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality. The float parameter is used to specify a tollerance about that direction. If the impact normal is within any of those thresholds, the weapon can stick
+
+* **SetStickDirections** : Set a list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality. The float parameter is used to specify a tollerance about that direction. If the impact normal is within any of those thresholds, the weapon can stick
+
+* **ClearStickDirections** : Clear the list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality
+
+* ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **AddStickDirection** : Add an entry to the list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality. The float parameter is used to specify a tollerance about that direction. If the impact normal is within any of those thresholds, the weapon can stick
+
+* ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **AddStickDirections** : Add multiple entries to the list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality..
+
+* ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **RemoveStickDirections** : Remove a specific entry from the list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality
