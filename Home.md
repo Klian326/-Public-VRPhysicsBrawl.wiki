@@ -1,6 +1,6 @@
 # Bugs
 
-[![Icon_Bug_01](https://user-images.githubusercontent.com/48155922/229072505-3684499b-0dbf-4d4b-a654-753979213d7a.png)](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/0.-Known-issues-and-how-to-solve-them)
+[![Icon_Bug_01](https://user-images.githubusercontent.com/48155922/229072505-3684499b-0dbf-4d4b-a654-753979213d7a.png)](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/0.-Bugs,-known-issues-and-limitations)
 
 # Discussion
 
