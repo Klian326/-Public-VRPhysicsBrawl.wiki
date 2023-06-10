@@ -13,6 +13,8 @@ Actor Component used for interaction communications with the player.
 
 ## Functions
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/95e8dc5d-8189-455f-9141-f1e92cc7a4a6)
+
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **GetIsInteractingWithPlayer** : Returns true if the owning actor is held by the player
 
 * v͟o͟i͟d͟ **SetIsInteractingWithHand** : Used notify interaction between player and this Interaction Component
