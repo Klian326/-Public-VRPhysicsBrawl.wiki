@@ -6,6 +6,8 @@ _Abstract, Blueprintable, BlueprintType_
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/511a680c-21b1-4868-b340-357d7aa077e6)
 
+![VRPBCharStruct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/50675af0-cebb-4537-a711-caf60a4d5b90)
+
 ## Properties
 
 * ![Icon_Name](https://github.com/Klian326/UnrealDocResources/assets/48155922/c593a170-f382-41f7-a32d-b4d02c08bcb8) **LeftHandRootBone** : Left hand root bone name
