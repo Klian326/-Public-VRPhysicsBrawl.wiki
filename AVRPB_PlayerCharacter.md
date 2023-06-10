@@ -30,6 +30,8 @@ _Abstract, Blueprintable, BlueprintType_
 
 ### Components Functions
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/fcb4bce6-09d5-475e-80e7-c205490150c4)
+
 * ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) **GetVRRoot** : Returns VRRoot component
 
 * ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) **GetVROffset** : Returns VROffset. This component is use as offset when syncing the capsule with the HMD
@@ -60,6 +62,8 @@ _Abstract, Blueprintable, BlueprintType_
 
 ### Interactions
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/2acd1f2a-b9c7-453e-bc09-56255e00ed1e)
+
 * v͟o͟i͟d͟ **TraceGrabInteraction** : Main function to use for grab interaction. Select which hand to use
 * v͟o͟i͟d͟ **EndGrabInteraction** : Main function to end any grab interaction with a specific hand
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **HandIsInteracting** : Returns true if the specified hand is currently interacting with any actor
@@ -67,11 +71,15 @@ _Abstract, Blueprintable, BlueprintType_
 
 ### Climbing
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/a8662df0-8d01-48b1-a27f-20fcd15c3e18)
+
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **GetCanClimb** : Returns true if this character currently has the ability to climb
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **GetCanClimb** : Returns true if the character is currently climbing something
 * v͟o͟i͟d͟ **SetHandClimbing** : Set a specified hand into climbing mode, which will affect movement mode too
 
 ### PhysicsHands
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/6a1a807f-6d97-4fd0-9ec3-075997974ba2)
 
 * v͟o͟i͟d͟ **GetHandPhysicsComponents** : Returns all the components responsable for the specified hand's physics simulation
 * v͟o͟i͟d͟ **EnablePhysicsHand** : Enables PhysicsHand Simulation
@@ -81,7 +89,9 @@ _Abstract, Blueprintable, BlueprintType_
 
 ### Utility
 
-* ![Icon_Vector](https://github.com/Klian326/UnrealDocResources/assets/48155922/33654158-b193-46c8-bccb-c6c97b127bbc) **GetMovementInputBasedOnHMD** : Utility to get Movement Input (usually with thumbsticks) based on the direction the HMD is facing
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/0ba4dc05-31fe-4888-b75a-6816f5655018)
+
+* ![Icon_Vector](https://github.com/Klian326/UnrealDocResources/assets/48155922/33654158-b193-46c8-bccb-c6c97b127bbc) **GetMovementInputBasedOnHMD** (DisplayName = "Get Forward Vector Based On HMD") : Utility to get Movement Input (usually with thumbsticks) based on the direction the HMD is facing
 
 ### HandAnimations
 
