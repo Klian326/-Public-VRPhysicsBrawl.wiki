@@ -1,6 +1,7 @@
 Parent: [UControlRig](https://docs.unrealengine.com/5.2/en-US/API/Plugins/ControlRig/UControlRig/)
 
 ***
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/1add33ca-f379-4f4f-9dc0-884823b6137b)
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/8ac57215-5ab4-4070-a6d4-8613ddfe8398)
 
