@@ -7,6 +7,8 @@ ProgressBar component, used to easily create any world space progress bar widget
 
 ## Properties
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/449f6546-5355-43e7-b373-f07fe3b494bc)
+
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bFollowPlayer** : Progress bar should constantly facing the player?
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bUsePitch** : Should use pitch when facing the player?
@@ -26,6 +28,8 @@ ProgressBar component, used to easily create any world space progress bar widget
 * ![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) **FadeTime** : Fade time
 
 ## Functions
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/92b65fdc-66bf-4798-8831-b4ec2f320882)
 
 * v͟o͟i͟d͟ **SetProgressBarVisibility** : Set progress bar visibility, this will trigger the "inactive" timer if enabled.
 
