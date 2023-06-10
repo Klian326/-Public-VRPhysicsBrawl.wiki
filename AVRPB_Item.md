@@ -1,0 +1,8 @@
+Parent: [AVRPB_Actor_Ability](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/AVRPB_Actor_Ability)
+
+_Abstract, Blueprintable_
+***
+
+Default class to use for any VR Item. It has a basics integration with the /*LINK PlayerInteractionComponent*/, and it inherits the /*LINK UVRPB_AbilitySystemComponent*/
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b998276d-5065-45c3-874e-deb05ae00976)
