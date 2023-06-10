@@ -103,3 +103,11 @@ Actor Component used to handle Physics Damage using Hit data
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **AddStickDirections** : Add multiple entries to the list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality..
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **RemoveStickDirections** : Remove a specific entry from the list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality
+
+### Physics
+
+* ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) **GetRadialPhysicsFieldComponentsReferences** : Returns all the components needed to calculate and apply a PhysicsField
+
+* **SetRadialPhysicsFieldComponentsReferences** : Set all the components needed to calculate and apply a PhysicsField
+
+* **StickWithComponent** : This fuction will create a dynamic constraint to stick the two interacting components together
