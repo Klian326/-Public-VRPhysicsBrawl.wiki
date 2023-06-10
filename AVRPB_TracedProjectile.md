@@ -40,3 +40,7 @@ Base class for traced projectiles.
 * ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) **PhysicsFieldData** : Physics Field hit data to apply
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bDebugEnabled** : Enable debug
+
+## BlueprintAssignable
+
+* **OnProjectileHit** : Called when any projectile instance hit something (FOnProjectileHit, ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) ProjectileHit)
