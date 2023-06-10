@@ -86,7 +86,9 @@ Actor Component used to handle Physics Damage using Hit data
 
 * v͟o͟i͟d͟ **ApplyPhysicsPointDamage** : Calculates the damage, based on the class properties (DamageRange, ImpactForceRange, EffectsDataTable), and spawn impact visual/sound effects. Also apply the damage as "PointDamage"
 
-### Filters
+### Areas
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/9cb4558f-9c6b-45d7-b493-f30fb251a2c4)
 
 * ![Icon_Array_Pointer](https://github.com/Klian326/UnrealDocResources/assets/48155922/f5ae5f56-8a01-4a77-bd6a-bb6bfbf0ca5d) **GetDamageAreas** : Returns an Array of DamageAreas. These Box Components are used to determine which volume of the weapon can be used to apply damage on impact
 
@@ -102,6 +104,8 @@ Actor Component used to handle Physics Damage using Hit data
 
 ### Stick
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/17de14c3-32cf-46e8-ae9b-9e22167613be)
+
 * ![Icon_Map_Pointer-float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/5afc7458-f000-48f4-bdd1-eee72353d0d7) GetStickDirections : Get the list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality. The float parameter is used to specify a tollerance about that direction. If the impact normal is within any of those thresholds, the weapon can stick
 
 * v͟o͟i͟d͟ **SetStickDirections** : Set a list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality. The float parameter is used to specify a tollerance about that direction. If the impact normal is within any of those thresholds, the weapon can stick
@@ -114,10 +118,12 @@ Actor Component used to handle Physics Damage using Hit data
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **RemoveStickDirections** : Remove a specific entry from the list of ArrowComponents used to determinate if a specific impact can enable the "Stick" functionality
 
+* v͟o͟i͟d͟ **StickWithComponent** : This fuction will create a dynamic constraint to stick the two interacting components together
+
 ### Physics
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/786e41ba-9b5b-4f17-9054-e78552302f93)
 
 * ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) **GetRadialPhysicsFieldComponentsReferences** : Returns all the components needed to calculate and apply a PhysicsField
 
 * v͟o͟i͟d͟ **SetRadialPhysicsFieldComponentsReferences** : Set all the components needed to calculate and apply a PhysicsField
-
-* v͟o͟i͟d͟ **StickWithComponent** : This fuction will create a dynamic constraint to stick the two interacting components together
