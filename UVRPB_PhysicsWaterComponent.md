@@ -7,6 +7,9 @@ _meta=(BlueprintSpawnableComponent)_
 Component used to handle water logics
 
 ## Properties
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b8c003d5-8363-4f91-933f-cdd2486a01c7)
+
 * ![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) **WaterLinearDamping** : Physics Linear Damping to add to any physics component entering this water volume (additive!)
 
 * ![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) **WaterAngularDamping** : Physics Angular Damping to add to any physics component entering this water volume (additive!)
