@@ -2,7 +2,7 @@ Parent: [UActorComponent](https://docs.unrealengine.com/5.2/en-US/API/Runtime/En
 
 ***
 
-Parent class for any AnimBlueprint used to handle animations for AVRPB_PlayerCharacter hands.
+Parent class for any AnimBlueprint used to handle animations for [AVRPB_PhysicsCharacter](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/AVRPB_PhysicsCharacter)'s hands.
 
 ## Properties
 
