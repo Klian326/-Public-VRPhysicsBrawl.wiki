@@ -4,7 +4,7 @@ Parent: [UCharacterMovementComponent](https://docs.unrealengine.com/5.2/en-US/AP
 
 Custom movement component used for VR syncing between capsule and HMD.
 
-## PROPERTIES
+## Properties
 
 * ![Icon_Array_Enum](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/12c6efea-7a87-4a20-8299-ad8b08fe170a) **HeadTraceChannels**: Set of channels to trace when changing the character's height, if any collision is detected, it will prevent the head to clip into any obstacle placed upon it
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bCanClimb**: This is a general switch to enable or disable the climbing mechaninc
@@ -13,7 +13,7 @@ Custom movement component used for VR syncing between capsule and HMD.
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/fbafbd35-fb7e-4f07-9eca-052b07a789d7)
 
-## FUNCTIONS
+## Functions
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **GetCanClimb** : Return if the character can Climb, climbing system can be enabled or disabled by using "SetClimbingEnabled"
 * **SetClimbingEnabled** : Enables or disables the ability to climb. If this is turned off while the character is climbing, all hands will be detached and the character will fall
