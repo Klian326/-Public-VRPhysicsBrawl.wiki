@@ -22,4 +22,8 @@ Parent class for any AnimBlueprint used to handle animations for AVRPB_PhysicsCh
 
 ### AnimGraph
 
+This AnimGraph structure will sync Snapshot Pose (default slot name: "_RagdollGetUp_"), then will fade to GetUp montage slot animation and the rest of the animation script.
+
+Make sure to override the current PhysAnimRootBone location to 0.0f ("pelvis" by default)
+
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/1d3d8765-0d4e-468d-a51e-531c2a381e8a)
