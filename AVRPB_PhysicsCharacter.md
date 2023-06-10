@@ -35,3 +35,7 @@ Important resources:
 * v͟o͟i͟d͟ **SetPhysicalAnimationEnabled** : Enable/Disable PhysicalAnimation
 
 * v͟o͟i͟d͟ **SetRagdollEnabled** : Set ragdoll mode enabled or disabled
+
+## BlueprintAssignable
+
+* **OnGetUpMontageFinish** : Delegate called when the "GetUp" AnimMontage is over (will specify if it's been interrupted or not) (FOnGetUpMontageFinish, ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bInterrupted)
