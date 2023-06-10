@@ -12,9 +12,9 @@ Actor Component used to handle firearms logics
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bIsAuto : Auto or semi-auto?
 * ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc)MagazineCapacity : Maximum magazine capacity
 * ![Icon_Enum](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/718719d9-51d5-4fec-a96a-13fb5876ab6b) RecoilAxis : Axis used to apply recoil the recoil, usually matches the weapon's forward axis
-* RecoilLinearForce : Linear force range to apply when fire a bullet
-* RecoilAngularForce : Angular force range to apply when fire a bullet
-* DefaultEffects : Visual effects assigned to this firearm
+* ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) RecoilLinearForce : Linear force range to apply when fire a bullet
+* ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) RecoilAngularForce : Angular force range to apply when fire a bullet
+* ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) DefaultEffects : Visual effects assigned to this firearm
 
 
 
