@@ -5,7 +5,7 @@ _meta=(BlueprintSpawnableComponent)_
 
 Actor Component used to handle firearms logics
 
-## PROPERTIES
+## Properties
 
 * ![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) FireDelay : Minimum time between two shots
 * ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) Burst : Amount of bullets fired consecutively when pulling the trigger (the burst can't be stopped, unless there are not enough bullets in the mag)
@@ -18,7 +18,7 @@ Actor Component used to handle firearms logics
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/a1cf6a29-0330-4a9d-96d3-f298111b1bf5)
 
-## FUNCTIONS
+## Functions
 
 * ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) **GetMagazineCapacity** : Returns magazine maximum capacity ("MagazineCapacity" property)
 * ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) **GetMagazineCount** : Returns how many bullets the mag is currently filled with
@@ -33,3 +33,12 @@ Actor Component used to handle firearms logics
 
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/4280ae39-ee0b-4dfe-85ca-f5653757636f)
+
+## BlueprintAssignable
+
+* Called when firing a shot (FOnFire);
+* Called when the firearm is trying to fire but it's out of ammo (FOnOutOfAmmo);
+* Called when reloading the firearm (FOnReloaded, ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) AmountReloaded, ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) Excess);
+* Called when emptying the magazine (FOnEmpty, ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) AmountRemoved);
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/0e7cb5ea-86df-47e5-a351-317577363d93)
