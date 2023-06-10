@@ -15,6 +15,10 @@ Actor Component used to handle Physics Damage using Hit data
 * ![Icon_Class](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/3e55b4b3-1df8-4ecf-b107-a11277ccd3fb) **PhysicsDamageType** : Physics damage type to apply for gameplay purposes
 * ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) **EffectsDataTable** : Data table to use for gathering damage visual effects, based on Physical Materials
 
+### Filters
+* ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) **ImpactForceRangeFilter** : DamageFilter - The impact impulse must be between these values to be accepted as valid damage (Min-Max). Set this value to FVector2D(0.0f, 0.0f) to avoid this filter (any impulse scale)
+* ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) **LinearVelocityRangeFilter** : DamageFilter - The linear velocity must be between these values to be accepted as valid damage (Min-Max). Set this value to FVector2D(0.0f, 0.0f) to avoid this filter (any linear velocity).
+* ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) **AngularVelocityRangeFilter** : DamageFilter - The angular velocity must be between these values to be accepted as valid damage (Min-Max). Set this value to FVector2D(0.0f, 0.0f) to avoid this filter (any angular velocity).
 
 ### Debug
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bDebugEnabled** : Show debug
