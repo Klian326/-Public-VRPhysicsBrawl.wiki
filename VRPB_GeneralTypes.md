@@ -2,9 +2,13 @@
 
 * **EVRSimpleAxis**
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/23625912-bb26-457a-8651-e2c4d8f53aff)
+
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/67c65921-828c-4c88-90c3-ad12d40236ea)
 
 * **EVRCustomMovementMode** 
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/8c9b837e-0bb2-46ae-b356-b2bc7ce8f0ff)
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/73fe8a2c-d345-4475-8496-8e428c482a0a)
 
@@ -12,7 +16,11 @@
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/556cd75c-0a59-4c39-878f-56f3d79ad5be)
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/eb622cc8-5a8b-4329-98c7-f1e4e98e6cce)
+
 * **EVRPhysicsHandAttachmentRule**
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/028862b9-9722-43c4-a273-1130db9f3684)
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/5062da28-b853-40c3-bb62-848352d11559)
 
