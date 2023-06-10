@@ -54,6 +54,8 @@ Actor Component used for interaction communications with the player.
 
 * **OnTagRequestClass** : Custom interaction delegate using GameplayTags and a class variable (FOnTagRequestClass, ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) PlayerCharacter, ![Icon_Enum](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/718719d9-51d5-4fec-a96a-13fb5876ab6b) Hand, ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) Tag, ![Icon_Name](https://github.com/Klian326/UnrealDocResources/assets/48155922/c593a170-f382-41f7-a32d-b4d02c08bcb8) EventTag, ![Icon_Class](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/3e55b4b3-1df8-4ecf-b107-a11277ccd3fb) Value)
 
+### Examples
+
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/5be72f87-cce9-46bc-a6f9-422f99059f24)
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/3a221986-ddc9-4faf-8996-298d1dd2f3c0)
