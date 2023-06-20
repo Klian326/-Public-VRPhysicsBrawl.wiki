@@ -9,4 +9,6 @@ Parent: [UControlRig](https://docs.unrealengine.com/5.2/en-US/API/Plugins/Contro
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/d6f493d4-0653-424b-bde1-656d20b60c6a)
 
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/d8234a06-1e5a-4e9b-bb62-c730e873386f)
+
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/533ff5ab-67c5-4b2c-861c-46be7c3373e5)
