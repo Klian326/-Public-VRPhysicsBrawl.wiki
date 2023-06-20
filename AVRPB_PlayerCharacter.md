@@ -16,7 +16,7 @@ _Abstract, Blueprintable, BlueprintType_
 
 * ![Icon_Set_enum](https://github.com/Klian326/UnrealDocResources/assets/48155922/d7c15e76-1234-48c7-b606-a97a53d4ccfd) **HandsInteractionChannels** : Channels to trace when trying to interact using hands
 
-* ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) **HandsInteractionOcclusion** : When tracing for grab interaction, select which channels to test for gram occlusion. If the trace can't reach the object but it's blocked by something else, the grab action won't happen
+* ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) **HandsInteractionOcclusion** : When tracing for grab interaction, select which channels to test for "grab occlusion". If the trace can't reach the object but it's blocked by something else, the grab action won't happen
 
 * ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **bEnableDebug** : Enable debug system
 
