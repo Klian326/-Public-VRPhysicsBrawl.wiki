@@ -35,3 +35,11 @@ Works on any [UPrimitiveComponent](https://docs.unrealengine.com/5.2/en-US/API/R
 If the [UPrimitiveComponent](https://docs.unrealengine.com/5.2/en-US/API/Runtime/Engine/Components/UPrimitiveComponent/) is a [USkeletalMeshComponent](https://docs.unrealengine.com/5.2/en-US/API/Runtime/Engine/Components/USkeletalMeshComponent/), the buoyant force will be applied on any physics simulation body.
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/0a1bba68-1b1b-41ce-8ffd-833d7cc0a09e)
+
+## Character Movements
+
+These logics are handled purely using blueprints. It's the same as any default [ACharacter](https://docs.unrealengine.com/5.2/en-US/API/Runtime/Engine/GameFramework/ACharacter/) because all the modifications needed to work in VR are coded inside the [UVRPB_CharacterMovementComponent](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/UVRPB_CharacterMovementComponent) class.
+
+![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/be051568-62b5-4e0c-bd3a-fe0bb69c7fb4)
+
+**Note**: [InWaterHeightPercentage](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/UVRPB_CharacterMovementComponent#properties) works only if the character is overlapping an actor owning [UVRPB_PhysicsWaterComponent](https://github.com/Klian326/-Public-VRPhysicsBrawl/wiki/UVRPB_PhysicsWaterComponent).
