@@ -30,6 +30,8 @@ Component used to handle water logics
 
 Use the tag "Buoyancy [value]", replace [value] with the actual buoyancy value you want to use.
 
-Works on any [UPrimitiveComponent](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/Components/UPrimitiveComponent/) simulating physics.
+Works on any [UPrimitiveComponent](https://docs.unrealengine.com/5.2/en-US/API/Runtime/Engine/Components/UPrimitiveComponent/) simulating physics.
+
+If the [UPrimitiveComponent](https://docs.unrealengine.com/5.2/en-US/API/Runtime/Engine/Components/UPrimitiveComponent/) is a [USkeletalMeshComponent](https://docs.unrealengine.com/5.2/en-US/API/Runtime/Engine/Components/USkeletalMeshComponent/), the buoyant force will be applied on any physics simulation body.
 
 ![image](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/0a1bba68-1b1b-41ce-8ffd-833d7cc0a09e)
